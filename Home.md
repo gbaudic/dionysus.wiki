@@ -4,7 +4,7 @@ Dionysus was originally written in the summer of 2011 as a new program to manage
 
 The primary language used during development was French; consequently, the software has been entirely translated (code comments, GUI, variable names) into English before being released. There may be some strange variable names in the code due to incomplete translation operations. 
 
-As a pub management system, Dionysus keeps track of a user database, as well as articles in store and transactions. Databases are stored as binary .dat files in order to keep the system requirements and dependencies as low as possible, and because this was sufficient at the time the code was written. CSV exports are planned as a functionality to be added in a later release. Dionysus only relies on the Java standard library, and the program size is also very small.
+As a pub management system, Dionysus keeps track of a user database, as well as articles in store and transactions. Databases are stored as binary .dat files in order to keep the system requirements and dependencies as low as possible, and because this was sufficient at the time the code was written. CSV exports are planned as a functionality to be added in a later release (probably v 0.4). Dionysus only relies on the Java standard library, and the program size is also very small.
 
 Quick links:
 
@@ -16,4 +16,4 @@ Have fun!
 
 Please remember that the software is alpha quality, so it is definitely not bug-free. Do not hesitate to open an issue or make a pull request if you find/correct a bug.  
 
-Also note that the binary database format which is used is not yet stabilized, which means some features may be added or removed between versions, making formats incompatible with other versions of the software. Please keep this in mind when considering to adopt a more recent release. 
+Also note that the binary database format which is used is not yet stabilized, which means some features may be added or removed between versions, making formats incompatible with other versions of the software. I will try to announce this in the CHANGELOG, but please keep this in mind when considering to adopt a more recent release. 
